@@ -1,71 +1,71 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-14T11:02:07.933Z",
-  "commit": "5097188f",
+  "generatedAt": "2026-11-19T18:35:09.921Z",
+  "commit": "a77ec466e",
   "suites": {
     "engine": {
-      "testFiles": 524,
-      "tests": 24028,
-      "passed": 24028,
+      "testFiles": 542,
+      "tests": 23840,
+      "passed": 23840,
       "failed": 0,
       "skipped": 4,
       "todo": 0,
-      "total": 24032
+      "total": 23844
     },
     "apiServer": {
-      "testFiles": 821,
-      "tests": 14500,
-      "passed": 14500,
+      "testFiles": 836,
+      "tests": 14835,
+      "passed": 14835,
       "failed": 0,
-      "skipped": 1812,
+      "skipped": 1828,
       "todo": 0,
-      "total": 16312
+      "total": 16663
     }
   },
   "assertionAudit": {
     "scope": "financialEngine",
-    "total": 21893,
+    "total": 19527,
     "byClass": {
-      "sourcing": 85,
-      "property": 2549,
-      "snapshot": 18631,
-      "other": 628
+      "sourcing": 86,
+      "property": 2571,
+      "snapshot": 16224,
+      "other": 646
     },
     "byScope": {
       "financialEngine": {
-        "total": 21893,
+        "total": 19527,
         "byClass": {
-          "sourcing": 85,
-          "property": 2549,
-          "snapshot": 18631,
-          "other": 628
+          "sourcing": 86,
+          "property": 2571,
+          "snapshot": 16224,
+          "other": 646
         }
       },
       "uiComponents": {
-        "total": 8431,
+        "total": 9405,
         "byClass": {
           "sourcing": 14,
-          "property": 4680,
-          "snapshot": 1842,
-          "other": 1895
+          "property": 5132,
+          "snapshot": 2151,
+          "other": 2108
         }
       },
       "endToEnd": {
-        "total": 164,
+        "total": 499,
         "byClass": {
           "sourcing": 2,
-          "property": 28,
-          "snapshot": 9,
-          "other": 125
+          "property": 98,
+          "snapshot": 36,
+          "other": 363
         }
       },
       "infrastructure": {
-        "total": 8864,
+        "total": 8907,
         "byClass": {
           "sourcing": 8,
-          "property": 4004,
-          "snapshot": 2633,
-          "other": 2219
+          "property": 4032,
+          "snapshot": 2645,
+          "other": 2222
         }
       }
     }
@@ -73,20 +73,20 @@
   "signals": 48,
   "tracks": 13,
   "nightly": {
-    "runs": 148,
-    "syntheticCompanies": 4521,
-    "snapshotAssertions": 55409,
+    "runs": 150,
+    "syntheticCompanies": 4597,
+    "snapshotAssertions": 56362,
     "firstRunId": "2026-04-28-001",
-    "lastRunId": "2026-11-14-002",
-    "lastPromotedAt": "2026-11-14T10:37:41.116Z"
+    "lastRunId": "2026-11-19-001",
+    "lastPromotedAt": "2026-11-19T18:09:44.076Z"
   },
   "assertionAccounting": {
-    "activeAssertions": 17308,
-    "lifetimeAuthoredAssertions": 97257,
-    "cumulativeVerifications": 1948920
+    "activeAssertions": 14864,
+    "lifetimeAuthoredAssertions": 98935,
+    "cumulativeVerifications": 1996760
   },
   "cohortComposition": {
-    "runId": "2026-11-14-002",
+    "runId": "2026-11-19-001",
     "companies": {
       "total": 38,
       "tierMix": 20,
