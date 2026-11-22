@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-20T10:44:18.075Z",
-  "commit": "6677882d3",
+  "generatedAt": "2026-11-22T10:44:43.115Z",
+  "commit": "a461b8a4e",
   "suites": {
     "engine": {
       "testFiles": 542,
-      "tests": 23820,
-      "passed": 23820,
+      "tests": 23395,
+      "passed": 23395,
       "failed": 0,
       "skipped": 4,
       "todo": 0,
-      "total": 23824
+      "total": 23399
     },
     "apiServer": {
-      "testFiles": 836,
-      "tests": 14835,
-      "passed": 14835,
+      "testFiles": 843,
+      "tests": 14924,
+      "passed": 14924,
       "failed": 0,
-      "skipped": 1828,
+      "skipped": 1836,
       "todo": 0,
-      "total": 16663
+      "total": 16760
     }
   },
   "assertionAudit": {
     "scope": "financialEngine",
-    "total": 19472,
+    "total": 18714,
     "byClass": {
       "sourcing": 86,
       "property": 2584,
-      "snapshot": 16149,
+      "snapshot": 15391,
       "other": 653
     },
     "byScope": {
       "financialEngine": {
-        "total": 19472,
+        "total": 18714,
         "byClass": {
           "sourcing": 86,
           "property": 2584,
-          "snapshot": 16149,
+          "snapshot": 15391,
           "other": 653
         }
       },
       "uiComponents": {
-        "total": 9407,
+        "total": 9438,
         "byClass": {
           "sourcing": 14,
-          "property": 5134,
-          "snapshot": 2151,
-          "other": 2108
+          "property": 5146,
+          "snapshot": 2158,
+          "other": 2120
         }
       },
       "endToEnd": {
@@ -73,20 +73,20 @@
   "signals": 48,
   "tracks": 13,
   "nightly": {
-    "runs": 151,
-    "syntheticCompanies": 4635,
-    "snapshotAssertions": 56800,
+    "runs": 152,
+    "syntheticCompanies": 4673,
+    "snapshotAssertions": 57266,
     "firstRunId": "2026-04-28-001",
-    "lastRunId": "2026-11-20-001",
-    "lastPromotedAt": "2026-11-20T10:18:48.114Z"
+    "lastRunId": "2026-11-22-001",
+    "lastPromotedAt": "2026-11-22T10:18:58.345Z"
   },
   "assertionAccounting": {
-    "activeAssertions": 14776,
-    "lifetimeAuthoredAssertions": 99697,
-    "cumulativeVerifications": 2011536
+    "activeAssertions": 14018,
+    "lifetimeAuthoredAssertions": 100515,
+    "cumulativeVerifications": 2040330
   },
   "cohortComposition": {
-    "runId": "2026-11-20-001",
+    "runId": "2026-11-22-001",
     "companies": {
       "total": 38,
       "tierMix": 20,
