@@ -1,71 +1,71 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-24T10:48:28.317Z",
-  "commit": "b2ee83704",
+  "generatedAt": "2026-12-01T07:10:41.225Z",
+  "commit": "379f94eeb",
   "suites": {
     "engine": {
-      "testFiles": 549,
-      "tests": 23938,
-      "passed": 23938,
+      "testFiles": 566,
+      "tests": 25591,
+      "passed": 25591,
       "failed": 0,
-      "skipped": 4,
+      "skipped": 2,
       "todo": 0,
-      "total": 23942
+      "total": 25593
     },
     "apiServer": {
-      "testFiles": 880,
-      "tests": 15494,
-      "passed": 15494,
+      "testFiles": 906,
+      "tests": 17854,
+      "passed": 17854,
       "failed": 0,
-      "skipped": 1892,
+      "skipped": 32,
       "todo": 0,
-      "total": 17386
+      "total": 17886
     }
   },
   "assertionAudit": {
     "scope": "financialEngine",
-    "total": 19509,
+    "total": 21859,
     "byClass": {
       "sourcing": 86,
-      "property": 2616,
-      "snapshot": 16149,
-      "other": 658
+      "property": 2637,
+      "snapshot": 18471,
+      "other": 665
     },
     "byScope": {
       "financialEngine": {
-        "total": 19509,
+        "total": 21859,
         "byClass": {
           "sourcing": 86,
-          "property": 2616,
-          "snapshot": 16149,
-          "other": 658
+          "property": 2637,
+          "snapshot": 18471,
+          "other": 665
         }
       },
       "uiComponents": {
-        "total": 9641,
+        "total": 10016,
         "byClass": {
           "sourcing": 14,
-          "property": 5263,
-          "snapshot": 2211,
-          "other": 2153
+          "property": 5455,
+          "snapshot": 2307,
+          "other": 2240
         }
       },
       "endToEnd": {
-        "total": 505,
+        "total": 537,
         "byClass": {
           "sourcing": 2,
-          "property": 98,
+          "property": 108,
           "snapshot": 36,
-          "other": 369
+          "other": 391
         }
       },
       "infrastructure": {
-        "total": 8960,
+        "total": 9034,
         "byClass": {
           "sourcing": 8,
-          "property": 4037,
-          "snapshot": 2671,
-          "other": 2244
+          "property": 4052,
+          "snapshot": 2718,
+          "other": 2256
         }
       }
     }
@@ -73,25 +73,26 @@
   "signals": 48,
   "tracks": 13,
   "nightly": {
-    "runs": 154,
-    "syntheticCompanies": 4749,
-    "snapshotAssertions": 58184,
+    "runs": 159,
+    "syntheticCompanies": 4964,
+    "snapshotAssertions": 60537,
     "firstRunId": "2026-04-28-001",
-    "lastRunId": "2026-11-24-001",
-    "lastPromotedAt": "2026-11-24T10:21:00.048Z"
+    "lastRunId": "2026-11-30-001",
+    "lastPromotedAt": "2026-11-30T10:18:32.304Z"
   },
   "assertionAccounting": {
-    "activeAssertions": 14776,
-    "lifetimeAuthoredAssertions": 102123,
-    "cumulativeVerifications": 2069932
+    "activeAssertions": 17087,
+    "lifetimeAuthoredAssertions": 106184,
+    "cumulativeVerifications": 2163588
   },
   "cohortComposition": {
-    "runId": "2026-11-24-001",
+    "runId": "2026-11-30-001",
     "companies": {
-      "total": 38,
+      "total": 43,
       "tierMix": 20,
       "revenueBands": 5,
-      "archetypes": 13
+      "archetypes": 13,
+      "controls": 5
     },
     "annualRevenueSpan": {
       "min": 50000,
@@ -132,7 +133,7 @@
       {
         "field": "cohortComposition.companies.total",
         "label": "Companies in the nightly cohort",
-        "counts": "Synthetic companies the most recent evidenced run put through the engine, split into a tier mix, a revenue-band segment that anchors the span at both ends, and named archetypes engineered so that every signal in the registry has somewhere to fire.",
+        "counts": "Synthetic companies tested in the most recent evidenced run. The cohort includes companies drawn from the tier mix, companies at the revenue-band anchors, and named archetypes designed to trigger each signal. Runs with the control band enabled also include healthy and borderline control companies.",
         "canDecreaseWhen": "The cohort is deliberately resized, or a segment is removed. The segments are reconciled against the committed snapshot rather than inferred from it, so a total that stops adding up fails the build instead of being published.",
         "source": "docs/decisions/2026-07-26-nightly-benchmark-coverage.md"
       },
@@ -217,7 +218,7 @@
           "label": "Companies, latest cohort",
           "field": "cohortComposition.companies.total",
           "kind": "latestRun",
-          "definition": "Synthetic companies the most recent evidenced run put through the engine, split into a tier mix, a revenue-band segment that anchors the span at both ends, and named archetypes engineered so that every signal in the registry has somewhere to fire.",
+          "definition": "Synthetic companies tested in the most recent evidenced run. The cohort includes companies drawn from the tier mix, companies at the revenue-band anchors, and named archetypes designed to trigger each signal. Runs with the control band enabled also include healthy and borderline control companies.",
           "computedFrom": "the most recent evidenced run's committed cohort."
         },
         {
