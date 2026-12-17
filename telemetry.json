@@ -1,43 +1,43 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T10:44:45.801Z",
-  "commit": "4bbf347de",
+  "generatedAt": "2026-12-17T10:44:57.730Z",
+  "commit": "0e9f73026",
   "suites": {
     "engine": {
-      "testFiles": 587,
-      "tests": 30231,
-      "passed": 30231,
+      "testFiles": 588,
+      "tests": 30707,
+      "passed": 30707,
       "failed": 0,
       "skipped": 5,
       "todo": 0,
-      "total": 30236
+      "total": 30712
     },
     "apiServer": {
       "testFiles": 930,
-      "tests": 16210,
-      "passed": 16210,
+      "tests": 16212,
+      "passed": 16212,
       "failed": 0,
       "skipped": 2174,
       "todo": 0,
-      "total": 18384
+      "total": 18386
     }
   },
   "assertionAudit": {
     "scope": "financialEngine",
-    "total": 29405,
+    "total": 30228,
     "byClass": {
       "sourcing": 86,
       "property": 2653,
-      "snapshot": 25988,
+      "snapshot": 26811,
       "other": 678
     },
     "byScope": {
       "financialEngine": {
-        "total": 29405,
+        "total": 30228,
         "byClass": {
           "sourcing": 86,
           "property": 2653,
-          "snapshot": 25988,
+          "snapshot": 26811,
           "other": 678
         }
       },
@@ -73,20 +73,20 @@
   "signals": 48,
   "tracks": 13,
   "nightly": {
-    "runs": 175,
-    "syntheticCompanies": 5652,
-    "snapshotAssertions": 68160,
+    "runs": 176,
+    "syntheticCompanies": 5695,
+    "snapshotAssertions": 68636,
     "firstRunId": "2026-04-28-001",
-    "lastRunId": "2026-12-16-001",
-    "lastPromotedAt": "2026-12-16T10:19:15.059Z"
+    "lastRunId": "2026-12-17-001",
+    "lastPromotedAt": "2026-12-17T10:19:22.372Z"
   },
   "assertionAccounting": {
-    "activeAssertions": 24589,
-    "lifetimeAuthoredAssertions": 119366,
-    "cumulativeVerifications": 2502050
+    "activeAssertions": 25412,
+    "lifetimeAuthoredAssertions": 120189,
+    "cumulativeVerifications": 2527462
   },
   "cohortComposition": {
-    "runId": "2026-12-16-001",
+    "runId": "2026-12-17-001",
     "companies": {
       "total": 43,
       "tierMix": 20,
